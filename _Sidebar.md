@@ -1,6 +1,7 @@
 ## 🚀 Getting Started
 
 - [[Home]]
+  - [[About]]
 - [[Server-Side]]
 - [[Client-Side]]
 - [[Frontend]]
